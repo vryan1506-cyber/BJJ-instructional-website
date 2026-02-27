@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Grip & Flow BJJ — Instructionals</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">GF</span>
+        <span class="brand-name">Grip & Flow BJJ</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#library">Library</a>
+        <a href="#programs">Programs</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="mobile-nav" hidden>
+      <a href="#library">Library</a>
+      <a href="#programs">Programs</a>
+      <a href="#about">About</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Learn BJJ step-by-step — without the fluff.</h1>
+          <p class="lead">
+            Short, clear instructionals with key details, common mistakes, and drills.
+            Build your game from fundamentals to competition-ready sequences.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#library">Browse Techniques</a>
+            <a class="btn" href="#programs">See Programs</a>
+          </div>
+
+          <div class="quick-stats">
+            <div class="stat"><strong>4</strong><span>Categories</span></div>
+            <div class="stat"><strong>Beginner</strong><span>Friendly</span></div>
+            <div class="stat"><strong>Mobile</strong><span>Optimised</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Start here</h3>
+          <p>Pick a category, filter by level, then save your favourites.</p>
+          <ul class="checklist">
+            <li>✅ Guard basics</li>
+            <li>✅ Passing fundamentals</li>
+            <li>✅ High-percentage subs</li>
+            <li>✅ Escapes & defence</li>
+          </ul>
+          <a class="btn small" href="#library">Open Library</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="library" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Technique Library</h2>
+          <p class="muted">Filter by category and level. Click a card to open the instructional.</p>
+        </div>
+
+        <div class="filters">
+          <div class="chips" role="tablist" aria-label="Category filters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="guard">Guard</button>
+            <button class="chip" data-filter="passing">Passing</button>
+            <button class="chip" data-filter="submissions">Submissions</button>
+            <button class="chip" data-filter="escapes">Escapes</button>
+          </div>
+
+          <div class="selects">
+            <label class="select">
+              <span>Level</span>
+              <select id="levelSelect">
+                <option value="all">All</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </label>
+
+            <label class="select">
+              <span>Search</span>
+              <input id="searchInput" type="search" placeholder="e.g. armbar, knee cut, shrimp..." />
+            </label>
+          </div>
+        </div>
+
+        <div id="grid" class="grid" aria-live="polite">
+          <!-- Cards injected by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Programs</h2>
+          <p class="muted">Structured plans you can follow week by week.</p>
+        </div>
+
+        <div class="grid programs">
+          <article class="program">
+            <h3>Beginner Foundations (4 weeks)</h3>
+            <p>Base positions, escapes, guard retention, and 3 go-to submissions.</p>
+            <ul>
+              <li>Week 1: Movement & frames</li>
+              <li>Week 2: Closed guard & sweeps</li>
+              <li>Week 3: Top control & passing</li>
+              <li>Week 4: Submissions & defence</li>
+            </ul>
+            <button class="btn small ghost" data-toast="Coming soon">Get program</button>
+          </article>
+
+          <article class="program">
+            <h3>Pressure Passing (3 weeks)</h3>
+            <p>Knee cut, headquarters, crossface control, and finishing sequences.</p>
+            <button class="btn small ghost" data-toast="Coming soon">Get program</button>
+          </article>
+
+          <article class="program">
+            <h3>Escape Toolkit (2 weeks)</h3>
+            <p>Mount, side control, back escapes + drilling templates.</p>
+            <button class="btn small ghost" data-toast="Coming soon">Get program</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about">
+        <div>
+          <h2>About</h2>
+          <p class="muted">
+            This is a starter template for a BJJ instructional site. Add your own videos, notes, and
+            sequences. You can host it free on GitHub Pages.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Next upgrades</h3>
+          <ul class="checklist">
+            <li>⭐ User accounts + saved favourites</li>
+            <li>⭐ Payments (Stripe) for premium courses</li>
+            <li>⭐ Upload your own videos</li>
+            <li>⭐ Progress tracking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Grip & Flow BJJ</small>
+      <small class="muted">Built with HTML/CSS/JS</small>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
